@@ -402,7 +402,7 @@ a{
     color:#22C55E;
 }
 
-.social-icons a{
+.social-icons a {
     display:inline-block;
     margin-right:15px;
     font-size:24px;
@@ -435,4 +435,12 @@ a{
         flex-direction:column;
     }
 
+}
+
+button{
+    transition: transform 0.4s ease-in-out;
+}
+
+button:hover{
+    transform: scale(1.08);
 }
